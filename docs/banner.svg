@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 282" width="1080" height="282" role="img" aria-label="Toolmoz · Shrink PDF">
+  <defs><linearGradient id="panel" x2="1" y2=".25"><stop stop-color="#101C3E"/><stop offset="1" stop-color="#233D86"/></linearGradient></defs>
+  <rect width="1080" height="282" rx="24" fill="url(#panel)"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect x="48" y="42" width="46" height="46" rx="12" fill="#FFFFFF"/>
+    <g transform="translate(51 45) scale(.83)" fill="none"><path d="m5 15 18-7 20 7-19 8Z" fill="#4265DF" opacity=".35"/><path d="m5 15 19 8v21L5 36Z" fill="#4265DF"/><path d="m24 23 19-8v21l-19 8Z" fill="#4265DF" opacity=".7"/><path d="m5 15-4 9 16 7 7-8m19-8 4 9-16 7-7-8" fill="#4265DF"/><rect x="15" y="7" width="8" height="8" rx="2" fill="#f0bc60"/><rect x="26" y="4" width="8" height="8" rx="2" fill="#4265DF"/><rect x="25" y="15" width="7" height="7" rx="2" fill="white"/></g>
+    <text x="108" y="75" font-size="30" font-weight="700" fill="#FFFFFF">Toolmoz</text>
+    <text x="48" y="165" font-size="55" font-weight="700" fill="#FFFFFF">Shrink PDF</text>
+    <g letter-spacing="2"><text x="50" y="229" font-size="17" font-weight="700" fill="#FF8872">DOCUMENTS</text></g>
+    <g transform="translate(752 60)"><rect x="0" y="5" width="108" height="148" rx="8" fill="#F3F6FF"/><rect x="12" y="20" width="43.2" height="8" rx="3" fill="#FF8872"/><rect x="12" y="38" width="84" height="5" rx="2" fill="#9FADD2"/><rect x="12" y="50" width="72" height="5" rx="2" fill="#9FADD2"/><rect x="12" y="62" width="84" height="5" rx="2" fill="#9FADD2"/><rect x="12" y="74" width="72" height="5" rx="2" fill="#9FADD2"/><text x="18" y="132" font-size="25" font-weight="700" fill="#263D81">PDF</text><path d="M127 80H172M158 66L172 80 158 94" fill="none" stroke="#FF8872" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="193" y="30" width="77" height="100" rx="8" fill="#F3F6FF"/><rect x="205" y="45" width="30.8" height="8" rx="3" fill="#FF8872"/><rect x="205" y="63" width="53" height="5" rx="2" fill="#9FADD2"/><rect x="205" y="75" width="41" height="5" rx="2" fill="#9FADD2"/><rect x="205" y="87" width="53" height="5" rx="2" fill="#9FADD2"/><rect x="205" y="99" width="41" height="5" rx="2" fill="#9FADD2"/></g>
+  </g>
+</svg>
